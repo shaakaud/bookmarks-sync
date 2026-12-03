@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :2227: for Floccus bookmark sync browser extension -->
+<!--- highestId :2228: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://microsoft.sharepoint.com/" id="1868">
   <title>Microsoft</title>
@@ -232,6 +232,9 @@
   </folder>
   <folder id="17">
     <title>Benefits</title>
+    <folder id="2228">
+      <title>Benefits</title>
+    </folder>
     <folder id="27">
       <title>ESPP</title>
       <bookmark href="https://microsoft.fidelitystockplan.com/us-espp-stock-awards" id="55">
