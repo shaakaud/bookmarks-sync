@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :2230: for Floccus bookmark sync browser extension -->
+<!--- highestId :2231: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://microsoft.sharepoint.com/" id="1868">
   <title>Microsoft</title>
@@ -234,6 +234,9 @@
     <title>Benefits</title>
     <folder id="2228">
       <title>Benefits</title>
+      <bookmark href="https://mydoctor.kaiserpermanente.org/ncal/applogin/" id="2231">
+        <title>Sign in | My Doctor Online</title>
+      </bookmark>
       <bookmark href="https://member.eyemedvisioncare.com/microsoft/en-us/private/dashboard" id="2229">
         <title>Vision Benefits | Dashboard</title>
       </bookmark>
