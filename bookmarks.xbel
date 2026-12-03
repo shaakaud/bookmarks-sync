@@ -654,11 +654,11 @@
       <bookmark href="https://learn.microsoft.com/en-us/azure/firewall/" id="1725">
         <title>Azure Firewall documentation | Microsoft Learn</title>
       </bookmark>
-      <bookmark href="https://eng.ms/docs/cloud-ai-platform/azure-core/azure-networking/hybrid-networking-pankajg/azure-firewall/azure-firewall-team-documentation/teamdocs/control_plane/feature_states/feature_profiles_datapath.html" id="2232">
-        <title>Regional datapath and deployment feature profiles | Azure Firewall Team Documentation</title>
-      </bookmark>
       <bookmark href="https://learn.microsoft.com/en-us/azure/firewall-manager/" id="1726">
         <title>Azure Firewall Manager documentation | Microsoft Learn</title>
+      </bookmark>
+      <bookmark href="https://eng.ms/docs/cloud-ai-platform/azure-core/azure-networking/hybrid-networking-pankajg/azure-firewall/azure-firewall-team-documentation/teamdocs/control_plane/feature_states/feature_profiles_datapath.html" id="2232">
+        <title>Regional datapath and deployment feature profiles | Azure Firewall Team Documentation</title>
       </bookmark>
       <bookmark href="https://learn.microsoft.com/en-us/azure/reliability/reliability-firewall" id="1727">
         <title>Reliability in Azure Firewall | Microsoft Learn</title>
