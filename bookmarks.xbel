@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :2229: for Floccus bookmark sync browser extension -->
+<!--- highestId :2230: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://microsoft.sharepoint.com/" id="1868">
   <title>Microsoft</title>
@@ -236,6 +236,9 @@
       <title>Benefits</title>
       <bookmark href="https://member.eyemedvisioncare.com/microsoft/en-us/private/dashboard" id="2229">
         <title>Vision Benefits | Dashboard</title>
+      </bookmark>
+      <bookmark href="https://www.deltadentalwa.com/" id="2230">
+        <title>Dental Insurance Plans In Washington | Delta Dental Of Washington</title>
       </bookmark>
     </folder>
     <folder id="27">
