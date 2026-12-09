@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :2232: for Floccus bookmark sync browser extension -->
+<!--- highestId :2233: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://microsoft.sharepoint.com/" id="1868">
   <title>Microsoft</title>
@@ -4499,6 +4499,9 @@
 </folder>
 <folder id="1264">
   <title>GoodReads</title>
+  <bookmark href="https://www.oreilly.com/library/view/agentic-engineering/0642572392291/" id="2233">
+    <title>Agentic Engineering [Book]</title>
+  </bookmark>
   <bookmark href="https://medium.com/keep-learning-keep-growing/33-websites-that-will-make-you-a-genius-53c5114c1d3d" id="1265">
     <title>33 Websites That Will Make You a Genius — Personal Growth — Medium</title>
   </bookmark>
