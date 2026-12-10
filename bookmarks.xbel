@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :2234: for Floccus bookmark sync browser extension -->
+<!--- highestId :2235: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://microsoft.sharepoint.com/" id="1868">
   <title>Microsoft</title>
@@ -684,6 +684,9 @@
     </folder>
     <folder id="2234">
       <title>Fleet</title>
+      <bookmark href="https://azfw-trends-dashboard-45a81a6d.azurewebsites.net/" id="2235">
+        <title>azfw-trends-dashboard</title>
+      </bookmark>
     </folder>
     <folder id="2176">
       <title>PIR</title>
