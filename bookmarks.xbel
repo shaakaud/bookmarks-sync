@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :2239: for Floccus bookmark sync browser extension -->
+<!--- highestId :2240: for Floccus bookmark sync browser extension -->
 
 <bookmark href="https://microsoft.sharepoint.com/" id="1868">
   <title>Microsoft</title>
@@ -192,6 +192,9 @@
     </bookmark>
     <bookmark href="https://tar.microsoft.com/tar" id="1784">
       <title>Time and Absence - Time Entry</title>
+    </bookmark>
+    <bookmark href="https://totalrewards.microsoft.com/overview" id="2240">
+      <title>Total Rewards Portal - Overview</title>
     </bookmark>
     <bookmark href="https://hrprofile.microsoft.com/DirectDeposit" id="1785">
       <title>HRweb Self Service - PD0LDWK0024RO</title>
